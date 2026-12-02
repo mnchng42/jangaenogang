@@ -1,0 +1,6 @@
+{
+  "name": "사총사 모임 정산",
+  "description": "강민창, 김대현, 서재운, 이지후 4인의 1차 술집(술값 따로·안주 같이) 및 2차·3차 모임 간편 정산기",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
