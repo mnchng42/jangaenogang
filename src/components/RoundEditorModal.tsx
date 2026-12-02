@@ -251,12 +251,12 @@ export function RoundEditorModal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-slate-900/50 backdrop-blur-xs sm:p-4"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 backdrop-blur-xs p-3 sm:p-4 pb-8 sm:pb-10"
       role="dialog"
       aria-modal="true"
       aria-labelledby="round-editor-title"
     >
-      <div className="bg-white w-full sm:max-w-2xl rounded-t-3xl sm:rounded-2xl shadow-xl border border-slate-200 max-h-[92vh] flex flex-col overflow-hidden">
+      <div className="bg-white w-full sm:max-w-2xl rounded-2xl shadow-xl border border-slate-200 max-h-[82vh] flex flex-col overflow-hidden">
         <div className="px-5 sm:px-6 py-4 border-b border-slate-200 flex items-center justify-between gap-4 shrink-0">
           <h2 id="round-editor-title" className="text-lg font-bold text-slate-900">
             {isEditing ? '지출 내역 수정' : '새 장소·지출 추가'}
@@ -1022,7 +1022,7 @@ export function RoundEditorModal({
             )}
           </div>
 
-          <div className="px-5 sm:px-6 py-4 border-t border-slate-200 bg-slate-50 flex items-center justify-between gap-3 shrink-0">
+          <div className="px-5 sm:px-6 pt-3.5 pb-5 border-t border-slate-200 bg-slate-50 flex items-center justify-between gap-3 shrink-0">
             <div className="text-sm text-slate-600">
               합계{' '}
               <strong className="text-base font-bold text-slate-900 font-num">
